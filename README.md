@@ -12,32 +12,30 @@ The goal is to document real-world performance, VRAM limitations, CPU/GPU offloa
 
 Performance benchmarks for conversational language models running locally.
 
-| GPU | Model | Details |
-|---|---|---|
-| AMD Radeon R9 290X 4 GB | Gemma 3 4B IT Q4_0 | [Benchmark](benchmarks/chat/amd-radeon-r9-290x/gemma-3-4b-it-q4_0/README.md) |
-| AMD Radeon R9 290X 4 GB | Qwen3 4B Instruct 2507 | [Benchmark](benchmarks/chat/amd-radeon-r9-290x/Qwen3-4B-Instruct-2507_0/README.md) |
-| NVIDIA GeForce GTX 680 4 GB | Gemma 3 4B IT Q4_K_M | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-680/gemma-3-4b-it-q4_0/README.md) |
-| NVIDIA GeForce GTX 680 4 GB | Qwen3 4B Instruct 2507 | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-680/Qwen3-4B-Instruct-2507_0/README.md) |
+| GPU | Benchmark |
+|---|---|
+| AMD Radeon R9 290X 4 GB | [Benchmark](benchmarks/chat/amd-radeon-r9-290x/README.md) |
+| NVIDIA GeForce GTX 680 4 GB | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-680/gemma-3-4b-it-q4_0/README.md) |
+| NVIDIA GeForce GTX 680 4 GB | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-680/Qwen3-4B-Instruct-2507_0/README.md) |
+| NVIDIA GeForce GTX 780 Ti 3 GB | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-780-ti/README.md) |
 
 ### Code Assistance
 
 Benchmarks evaluating the ability of older GPUs to run models designed for programming and code generation.
 
-| GPU | Model | Details |
-|---|---|---|
-| AMD Radeon R9 290X 4 GB | Qwen2.5-Coder 1.5B Instruct | [Benchmark](benchmarks/code/amd-radeon-r9-290x/Qwen2.5-Coder-1.5B-Instruct/README.md) |
-| AMD Radeon R9 290X 4 GB | Qwen2.5-Coder 3B Instruct | [Benchmark](benchmarks/code/amd-radeon-r9-290x/Qwen2.5-Coder-3B-Instruct/README.md) |
-| AMD Radeon R9 290X 4 GB | Qwen2.5-Coder 7B Instruct | [Benchmark](benchmarks/code/amd-radeon-r9-290x/Qwen2.5-Coder-7B-Instruct/README.md) |
-
-No GTX 680 code-assistance benchmarks are currently documented.
+| GPU | Benchmark |
+|---|---|
+| AMD Radeon R9 290X 4 GB | [Benchmark](benchmarks/code/amd-radeon-r9-290x/README.md) |
+| NVIDIA GeForce GTX 780 Ti 3 GB | [Benchmark](benchmarks/code/nvidia-geforce-gtx-780-ti/README.md) |
 
 ### Image Generation
 
 Benchmarks exploring local image generation on legacy graphics hardware.
 
-| GPU | Model | Details |
-|---|---|---|
-| AMD Radeon R9 290X 4 GB | FLUX.2 Klein 4B Q4_0 | [Benchmark](benchmarks/image-generation/amd-radeon-r9-290x/flux-2-klein-4b-Q4_0/README.md) |
+| GPU | Benchmark |
+|---|---|
+| AMD Radeon R9 290X 4 GB | [Benchmark](benchmarks/image-generation/amd-radeon-r9-290x/README.md) |
+| NVIDIA GeForce GTX 780 Ti 3 GB | [Benchmark](benchmarks/image-generation/nvidia-geforce-gtx-780-ti/README.md) |
 
 **NVIDIA GeForce GTX 680:** Image generation attempts were unsuccessful. No images could be generated with the tested software configuration.
 
@@ -86,22 +84,7 @@ Depending on the workload, benchmarks may include:
 - A model successfully running does not necessarily mean it is practical for interactive use.
 - Failed workloads are documented where relevant to illustrate hardware and software compatibility limitations.
 
-## Repository Structure
 
-```text
-.
-├── README.md
-└── benchmarks
-    ├── chat
-    │   ├── amd-radeon-r9-290x
-    │   └── nvidia-geforce-gtx-680
-    ├── code
-    │   └── amd-radeon-r9-290x
-    └── image-generation
-        └── amd-radeon-r9-290x
-```
-
-Each model directory contains its own `README.md` with detailed benchmark information.
 
 ## License
 
