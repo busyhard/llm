@@ -49,6 +49,7 @@ This reference run uses the same 4K context, batch size, thread count, model, an
 | Qwen 2.5 1.5B Instruct Q8 | 65536 | 436.07 | 150.06 | 52.83 | 1.89 | 488.90 | 18/29 | CPU offload |
 | Qwen 2.5 3B Instruct Q4_K_M | 4096 | 10.70 | 373.56 | 5.78 | 17.30 | 16.48 | 37/37 | |
 | Qwen 2.5 3B Instruct Q4_K_M | 8192 | 27.38 | 295.52 | 6.58 | 15.21 | 33.96 | 37/37 | |
+| Qwen 2.5 3B Instruct Q4_K_M | 16384 | 76.65 | 212.45 | 14.78 | 6.76 | 91.43 | 32/37 | CPU offload |
 | Qwen 2.5 3B Instruct Q4_K_M | 16384 | 76.43 | 213.05 | 13.77 | 7.26 | 90.20 | 32/37 | CPU offload |
 | Qwen 2.5 3B Instruct Q4_K_M | 32768 | 236.73 | 138.00 | 39.62 | 2.52 | 276.35 | 25/37 | CPU offload |
 | Qwen 3 4B Instruct Q4_K_M | 4096 | 16.77 | 238.25 | 17.20 | 5.81 | 33.97 | 25/37 | CPU offload |
