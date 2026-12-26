@@ -14,10 +14,17 @@ Performance benchmarks for conversational language models running locally.
 
 | GPU | Benchmark |
 |---|---|
+| AMD Radeon HD 7870 2 GB | [Benchmark](benchmarks/chat/amd-radeon-hd-7870/README.md) |
 | AMD Radeon R9 290X 4 GB | [Benchmark](benchmarks/chat/amd-radeon-r9-290x/README.md) |
+| AMD Radeon R9 390X 8 GB | [Benchmark](benchmarks/chat/amd-radeon-r9-390x/README.md) |
+| AMD Radeon RX 480 8 GB | [Benchmark](benchmarks/chat/amd-radeon-rx-480/README.md) |
+| AMD Radeon RX 590 8 GB | [Benchmark](benchmarks/chat/amd-radeon-rx-590/README.md) |
+| AMD Radeon RX Vega 64 8 GB | [Benchmark](benchmarks/chat/amd-radeon-rx-vega64/README.md) |
 | NVIDIA GeForce GTX 680 4 GB | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-680/gemma-3-4b-it-q4_0/README.md) |
 | NVIDIA GeForce GTX 680 4 GB | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-680/Qwen3-4B-Instruct-2507_0/README.md) |
 | NVIDIA GeForce GTX 780 Ti 3 GB | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-780-ti/README.md) |
+| NVIDIA GeForce GTX 980 Ti 6 GB | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-980-ti/README.md) |
+| NVIDIA TITAN Xp 12 GB | [Benchmark](benchmarks/chat/nvidia-titan-xp/README.md) |
 
 ### Code Assistance
 
@@ -25,8 +32,14 @@ Benchmarks evaluating the ability of older GPUs to run models designed for progr
 
 | GPU | Benchmark |
 |---|---|
+| AMD Radeon HD 7870 2 GB | [Benchmark](benchmarks/code/amd-radeon-hd-7870/README.md) |
 | AMD Radeon R9 290X 4 GB | [Benchmark](benchmarks/code/amd-radeon-r9-290x/README.md) |
+| AMD Radeon R9 390X 8 GB | [Benchmark](benchmarks/code/amd-radeon-r9-390x/README.md) |
+| AMD Radeon RX 590 8 GB | [Benchmark](benchmarks/code/amd-radeon-rx-590/README.md) |
+| AMD Radeon RX Vega 64 8 GB | [Benchmark](benchmarks/code/amd-radeon-rx-vega64/README.md) |
 | NVIDIA GeForce GTX 780 Ti 3 GB | [Benchmark](benchmarks/code/nvidia-geforce-gtx-780-ti/README.md) |
+| NVIDIA GeForce GTX 980 Ti 6 GB | [Benchmark](benchmarks/code/nvidia-geforce-gtx-980-ti/README.md) |
+| NVIDIA TITAN Xp 12 GB | [Benchmark](benchmarks/code/nvidia-titan-xp/README.md) |
 
 ### Image Generation
 
@@ -35,7 +48,12 @@ Benchmarks exploring local image generation on legacy graphics hardware.
 | GPU | Benchmark |
 |---|---|
 | AMD Radeon R9 290X 4 GB | [Benchmark](benchmarks/image-generation/amd-radeon-r9-290x/README.md) |
+| AMD Radeon R9 390X 8 GB | [Benchmark](benchmarks/image-generation/amd-radeon-r9-390x/README.md) |
+| AMD Radeon RX 590 8 GB | [Benchmark](benchmarks/image-generation/amd-radeon-rx-590/README.md) |
+| AMD Radeon RX Vega 64 8 GB | [Benchmark](benchmarks/image-generation/amd-radeon-rx-vega64/README.md) |
 | NVIDIA GeForce GTX 780 Ti 3 GB | [Benchmark](benchmarks/image-generation/nvidia-geforce-gtx-780-ti/README.md) |
+| NVIDIA GeForce GTX 980 Ti 6 GB | [Benchmark](benchmarks/image-generation/nvidia-geforce-gtx-980-ti/README.md) |
+| NVIDIA TITAN Xp 12 GB | [Benchmark](benchmarks/image-generation/nvidia-titan-xp/README.md) |
 
 **NVIDIA GeForce GTX 680:** Image generation attempts were unsuccessful. No images could be generated with the tested software configuration.
 

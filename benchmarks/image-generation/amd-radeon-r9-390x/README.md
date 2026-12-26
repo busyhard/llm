@@ -23,7 +23,7 @@ This reference run disables GPU acceleration and uses the same image size and st
 | Model | Image size | End-to-end time (s) | Notes |
 | --- | --- | ---: | --- |
 | FLUX.2 klein 4B Q4 / Qwen3-4B-Q4_K_M | 512 × 512 | 600 | CPU-only baseline 4 threads |
-| FLUX.2 klein 4B Q4 / Qwen3-4B-Q4_K_M | 512 × 512 | 213 | CPU-only baseline 20 threads |
+| FLUX.2 klein 9B Q4 / Qwen3-4B-Q4_K_M | 512 × 512 | 213 | CPU-only baseline 20 threads |
 
 ### GPU-assisted results
 
