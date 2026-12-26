@@ -23,9 +23,12 @@ This reference run uses the same 4K context, batch size, thread count, model, an
 
 | Model | Context | Processing time (s) | Processing (tokens/s) | Generation time (s) | Generation (tokens/s) | Total time (s) | GPU layers / total | Notes |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Qwen 2.5 Coder 1.5B Instruct Q8 | 4096 | 42.00 | 95.15 | 7.60 | 13.16 | 49.59 | 0/29 | CPU-only baseline |
-| Qwen 2.5 Coder 3B Instruct Q4_K_M | 4096 | 73.81 | 54.14 | 10.24 | 9.76 | 84.05 | 0/37 | CPU-only baseline |
-| Qwen 2.5 Coder 7B Instruct Q4_K_M | 4096 | 164.75 | 24.26 | 21.12 | 4.73 | 185.87 | 0/29 | CPU-only baseline |
+| Qwen 2.5 Coder 1.5B Instruct Q8 | 4096 | 42.00 | 95.15 | 7.60 | 13.16 | 49.59 | 0/29 | CPU-only baseline 4 threads |
+| Qwen 2.5 Coder 3B Instruct Q4_K_M | 4096 | 73.81 | 54.14 | 10.24 | 9.76 | 84.05 | 0/37 | CPU-only baseline 4 threads |
+| Qwen 2.5 Coder 7B Instruct Q4_K_M | 4096 | 164.75 | 24.26 | 21.12 | 4.73 | 185.87 | 0/29 | CPU-only baseline 4 threads |
+| Qwen 2.5 Coder 1.5B Instruct Q8 | 4096 | 17.55 | 227.67 | 6.36 | 15.73 | 23.91 | 0/29 | CPU-only baseline 20 threads |
+| Qwen 2.5 Coder 3B Instruct Q4_K_M | 4096 | 31.36 | 127.41 | 7.94 | 12.59 | 39.30 | 0/37 | CPU-only baseline 20 threads |
+| Qwen 2.5 Coder 7B Instruct Q4_K_M | 4096 | 65.62 | 60.90 | 16.69 | 5.99 | 82.32 | 0/29 | CPU-only baseline 20 threads |
 
 ### GPU-assisted results
 

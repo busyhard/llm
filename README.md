@@ -20,8 +20,6 @@ Performance benchmarks for conversational language models running locally.
 | AMD Radeon RX 480 8 GB | [Benchmark](benchmarks/chat/amd-radeon-rx-480/README.md) |
 | AMD Radeon RX 590 8 GB | [Benchmark](benchmarks/chat/amd-radeon-rx-590/README.md) |
 | AMD Radeon RX Vega 64 8 GB | [Benchmark](benchmarks/chat/amd-radeon-rx-vega64/README.md) |
-| NVIDIA GeForce GTX 680 4 GB | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-680/gemma-3-4b-it-q4_0/README.md) |
-| NVIDIA GeForce GTX 680 4 GB | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-680/Qwen3-4B-Instruct-2507_0/README.md) |
 | NVIDIA GeForce GTX 780 Ti 3 GB | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-780-ti/README.md) |
 | NVIDIA GeForce GTX 980 Ti 6 GB | [Benchmark](benchmarks/chat/nvidia-geforce-gtx-980-ti/README.md) |
 | NVIDIA TITAN Xp 12 GB | [Benchmark](benchmarks/chat/nvidia-titan-xp/README.md) |

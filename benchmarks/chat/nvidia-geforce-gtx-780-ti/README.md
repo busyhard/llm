@@ -15,6 +15,8 @@ Benchmark results for running chat LLMs on Nvidia GeForce GTX 780 Ti 3 GB VRAM. 
     - 4 threads
     - 512 batch size
 
+## Results
+
 ### CPU-only baseline (4K context)
 
 This reference run uses the same 4K context, batch size, thread count, model, and KV-cache quantization as the GPU-assisted runs below. All model layers are processed on the CPU.

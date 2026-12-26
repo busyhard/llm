@@ -15,6 +15,21 @@ Benchmark results for running chat LLMs on Nvidia TITAN Xp 12 GB VRAM. For each 
     - 4 threads
     - 512 batch size
 
+## Results
+
+### CPU-only baseline 4 threads (4K context)
+
+This reference run uses the same 4K context, batch size, thread count, model, and KV-cache quantization as the GPU-assisted runs below. All model layers are processed on the CPU.
+
+| Model | Context | Processing time (s) | Processing (tokens/s) | Generation time (s) | Generation (tokens/s) | Total time (s) | GPU layers / total | Notes |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| Qwen 2.5 7B Instruct Q4_K_M | 4096 | 164.42 | 24.3 | 20.91 | 4.78 | 185.33 | 0/29 | CPU-only baseline 4 threads |
+| Qwen 3 VL 8B Instruct Q4_K_M | 4096 | 180.31 | 22.16 | 27.73 | 3.61 | 208.04 | 0/37 | CPU-only baseline 4 threads |
+| Meta Llama 3.1 8B Instruct Q4_K_M | 4096 | 180.28 | 22.17 | 25.79 | 3.88 | 206.07 | 0/33 | CPU-only baseline 4 threads |
+| Qwen 2.5 7B Instruct Q4_K_M | 4096 | 64.08 | 62.36 | 17.12 | 5.84 | 81.20 | 0/29 | CPU-only baseline 20 threads |
+| Qwen 3 VL 8B Instruct Q4_K_M | 4096 | 71.98 | 55.51 | 27.57 | 3.63 | 99.55 | 0/37 | CPU-only baseline 20 threads |
+| Meta Llama 3.1 8B Instruct Q4_K_M | 4096 | 70.31 | 56.83 | 20.27 | 4.93 | 90.58 | 0/33 | CPU-only baseline 20 threads |
+
 ### GPU-assisted results
 
 | Model | Context | Processing time (s) | Processing (tokens/s) | Generation time (s) | Generation (tokens/s) | Total time (s) | GPU layers/total | Notes |
@@ -41,12 +56,12 @@ Benchmark results for running chat LLMs on Nvidia TITAN Xp 12 GB VRAM. For each 
 | DeepSeek R1 Distill Qwen 7B Q4_K_M | 32768 | 65.35 | 499.93 | 5.33 | 18.74 | 70.68 | 29/29 |  |
 | DeepSeek R1 Distill Qwen 7B Q4_K_M | 65536 | 209.65 | 312.12 | 8.62 | 11.61 | 218.26 | 29/29 |  |
 | DeepSeek R1 Distill Qwen 7B Q4_K_M | 131072 | 776.24 | 168.73 | 15.88 | 6.3 | 792.12 | 29/29 |  |
-| Qwen 3.5 9B Q4_K_M | 4096 | 4.11 | 971.79 | 2.39 | 41.77 | 6.51 | 33/36 | CPU offload |
-| Qwen 3.5 9B Q4_K_M | 8192 | 8.84 | 915.38 | 2.48 | 40.34 | 11.32 | 33/36 | CPU offload |
-| Qwen 3.5 9B Q4_K_M | 16384 | 19.71 | 826.31 | 2.65 | 37.71 | 22.36 | 33/36 | CPU offload |
-| Qwen 3.5 9B Q4_K_M | 32768 | 47.42 | 688.86 | 2.99 | 33.5 | 50.41 | 33/36 | CPU offload |
-| Qwen 3.5 9B Q4_K_M | 65536 | 125.49 | 521.46 | 3.72 | 26.85 | 129.21 | 33/36 | CPU offload |
-| Qwen 3.5 9B Q4_K_M | 131072 | 371.99 | 352.09 | 6.5 | 15.38 | 378.49 | 33/36 | CPU offload |
+| Qwen 3.5 9B Q4_K_M | 4096 | 4.11 | 971.79 | 2.39 | 41.77 | 6.51 | 33/33 |  |
+| Qwen 3.5 9B Q4_K_M | 8192 | 8.84 | 915.38 | 2.48 | 40.34 | 11.32 | 33/33 |  |
+| Qwen 3.5 9B Q4_K_M | 16384 | 19.71 | 826.31 | 2.65 | 37.71 | 22.36 | 33/33 |  |
+| Qwen 3.5 9B Q4_K_M | 32768 | 47.42 | 688.86 | 2.99 | 33.5 | 50.41 | 33/33 |  |
+| Qwen 3.5 9B Q4_K_M | 65536 | 125.49 | 521.46 | 3.72 | 26.85 | 129.21 | 33/33 |  |
+| Qwen 3.5 9B Q4_K_M | 131072 | 371.99 | 352.09 | 6.5 | 15.38 | 378.49 | 33/33 |  |
 | Gemma 4 12B Instruct Q4_K_M | 4096 | 6.62 | 603.84 | 4.42 | 22.61 | 11.04 | 49/49 |  |
 | Gemma 4 12B Instruct Q4_K_M | 8192 | 15.78 | 512.8 | 4.64 | 21.55 | 20.42 | 49/49 |  |
 | Gemma 4 12B Instruct Q4_K_M | 16384 | 39 | 417.58 | 5.06 | 19.77 | 44.06 | 49/49 |  |

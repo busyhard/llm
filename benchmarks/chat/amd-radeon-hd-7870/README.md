@@ -15,6 +15,15 @@ Benchmark results for running chat LLMs on AMD Radeon HD 7870 2 GB VRAM. For eac
     - 4 threads
     - 512 batch size
 
+### CPU-only baseline (4K context)
+
+This reference run uses the same 4K context, batch size, thread count, model, and KV-cache quantization as the GPU-assisted runs below. All model layers are processed on the CPU.
+
+| Model | Context | Processing time (s) | Processing (tokens/s) | Generation time (s) | Generation (tokens/s) | Total time (s) | GPU layers / total | Notes |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| Gemma 3 1B Instruct Q8 | 4096 | 21.23 | 188.27 | 4.01 | 24.94 | 25.23 | 0/27 | CPU-only baseline |
+| Qwen 2.5 1.5B Instruct Q8 | 4096 | 41.95 | 95.27 | 7.51 | 13.32 | 49.45 | 0/29 | CPU-only baseline |
+
 ### GPU-assisted results
 
 | Model | Context | Processing time (s) | Processing (tokens/s) | Generation time (s) | Generation (tokens/s) | Total time (s) | GPU layers/total | Notes |
